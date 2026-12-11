@@ -1,0 +1,3 @@
+- insert:
+    - id: table-borders
+      name: '@local/dsh-table-borders'

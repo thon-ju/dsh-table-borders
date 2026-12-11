@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Table borders",
+    "description": "Draws full grid borders on Markdown tables in conversations, with configurable border width and cell padding. Turn the plugin off to restore the built-in style, which keeps only horizontal rules."
+  }
+}

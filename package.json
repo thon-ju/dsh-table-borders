@@ -1,0 +1,30 @@
+{
+  "name": "@local/dsh-table-borders",
+  "version": "1.1.5",
+  "private": true,
+  "type": "module",
+  "description": "给 DSH 对话中的 Markdown 表格加上完整网格边框，边框线宽与单元格内边距可配置。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
